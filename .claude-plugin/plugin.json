@@ -1,0 +1,15 @@
+{
+  "name": "skillreg-cli-skill",
+  "description": "Skill 注册与转换管理工具 — 注册外部 skill、转换为 git 子仓、同步管理",
+  "version": "0.1.0",
+  "author": {
+    "name": "kex"
+  },
+  "skills": "./skill",
+  "keywords": [
+    "skillreg",
+    "management",
+    "sync",
+    "dashboard"
+  ]
+}

@@ -1,0 +1,12 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "skillreg-cli"
+version = "0.1.0"
+description = "Skill 注册与转换工具 — 将外部目录沉淀的 skill 注册到 agent-skills 仓库，或转换文件 skill 为 git 子仓"
+requires-python = ">=3.8"
+
+[project.scripts]
+skillreg = "skillreg_cli.main:main"
